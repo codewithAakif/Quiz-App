@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #1f76f8;
+}
+
+h1 {
+    font-size: 25px;
+    border-radius: 50%;
+    color: #fff;
+    box-shadow:3px 9px rgba(12, 23, 25, 0.3),-3px -5px 4px rgba(12, 23, 25, 0.3);
+    font-weight: 600;
+    padding-bottom: 30px;
+    /* border-bottom: 1px solid black; */
+    text-align: center;
+    padding-top: 5px;
+}
+
+.app {
+    /* background-color: #fff; */
+    box-shadow: 3px 3px 9px rgba(12, 23, 25, 0.3),-3px -5px 4px rgba(12, 23, 25, 0.3);
+    width: 90%;
+    max-width: 600px;
+    margin: 100px auto 0;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.quiz {
+    padding: 20px 0;
+}
+
+.quiz h2 {
+    font-size: 25px;
+    color: #001e4d;
+    font-weight: 600;
+    padding-bottom: 20px;
+
+}
+.btn{
+    background-color: #fff;
+    color: #222;
+    width: 100%;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    text-align: left;
+    border:1px solid #222;
+    cursor: pointer;
+    font-size: 17px;
+    font-weight: 500;
+    position: relative;
+    transition: all 0.6s ease;
+}
+.btn::after{
+    content: "";
+    height: 18px;
+    width: 18px;
+    border-radius: 50%;
+    position: absolute;
+    right: 10px;
+    
+}
+#next-btn,#next-btn:hover{
+    text-align: center;
+    width: 150px;
+    background-color: #001e4d;
+    color: white;
+    font-size: 20px;
+    padding: 10px;
+    border: none;
+    border:1px solid #222;
+    border-radius: 8px;
+    margin: 10px auto 0;
+    display: none;
+    cursor: pointer;
+}
+.btn:hover:not([disabled]){
+    background-color: rgb(208, 33, 231);
+    color: #fff;
+}
+.btn:disabled{
+    cursor: no-drop;
+}
+.correct{
+    background-color: rgb(122, 243, 122);
+}
+.btn.correct::after{
+    background-image: url(correct.svg);
+}
+.btn.incorrect::after{
+    background-image: url(wrong.svg);
+}
+.incorrect{
+    background-color: rgb(233, 94, 94);
+}
